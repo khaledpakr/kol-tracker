@@ -1,27 +1,205 @@
 [
  {
-  "wallet": "marcell",
-  "error": "time_budget_skipped"
- },
- {
-  "wallet": "cwuhn4",
-  "error": "time_budget_skipped"
- },
- {
+  "type": "SELL",
+  "mint": "BLevzdtAkwvjEcU3bDpLHLEjFp6Dn6oZjgJ3gSK6pump",
+  "tokens": 151660777.334045,
+  "sol": 5.507174576,
+  "pre": 151660777.334045,
+  "post": 0.0,
   "wallet": "zeropnl",
-  "error": "time_budget_skipped"
+  "sig": "37kXFacGH2TQgTCtfbE5DMYD8hL8wWAckW5QJiZC8ES96CNXmTZXisTZ8iR6AdxdDB738Z8kuDh2xACWoBiJpjMA",
+  "time": 1795914767,
+  "pct_sold": 100.0
  },
  {
-  "wallet": "decu",
-  "error": "time_budget_skipped"
+  "type": "BUY",
+  "mint": "BLevzdtAkwvjEcU3bDpLHLEjFp6Dn6oZjgJ3gSK6pump",
+  "tokens": 151660777.334045,
+  "sol": 5.07818372,
+  "pre": 0,
+  "post": 151660777.334045,
+  "wallet": "zeropnl",
+  "sig": "5LU3AP3TLSQ1TBScxzkAUEbXVALRDkjtfFGabAeDXQxFvuA3fCiujFHuo4H1BYcFhTKVjTsE9G4igukEJ7s7Qdtq",
+  "time": 1795914757
  },
  {
-  "wallet": "Cented",
-  "error": "time_budget_skipped"
+  "type": "SELL",
+  "mint": "HjGTsazQZrSRt4ZkzaZ6g7kToqwfej9ndc9RhorCpump",
+  "tokens": 34199203.120618,
+  "sol": 0.974253639,
+  "pre": 34199203.120618,
+  "post": 0.0,
+  "wallet": "zeropnl",
+  "sig": "33mEPRfeFmYFPpDaVNDgopi7y8YZQtJebS8KEJ8icQtzs7T99onGhjy1Cs9gaurmWTzTTEsx8qZeZfwcUeb25Gn6",
+  "time": 1795908973,
+  "pct_sold": 100.0
  },
  {
-  "wallet": "trunoest",
-  "error": "time_budget_skipped"
+  "type": "BUY",
+  "mint": "HjGTsazQZrSRt4ZkzaZ6g7kToqwfej9ndc9RhorCpump",
+  "tokens": 34199203.120618,
+  "sol": 1.01856236,
+  "pre": 0,
+  "post": 34199203.120618,
+  "wallet": "zeropnl",
+  "sig": "2TTB7trrzkWfdzB3SPRfKKBk9rw27wyWVf8wXrEYXjtjGedLjWArdPKihfeBMv9kEbKgsctinzBjrzZayQpaJtza",
+  "time": 1795908941
+ },
+ {
+  "type": "SELL",
+  "mint": "B1u4ckLd3L5tik1DdS7Q42nx7j1avmHmFbdUQtiQpump",
+  "tokens": 8159866.65477,
+  "sol": 0.736107042,
+  "pre": 8159866.65477,
+  "post": 0.0,
+  "wallet": "zeropnl",
+  "sig": "49JTCoiUnVbmMHd3k6HdQRmwZSK2V8Gswfe685Ly6hYWmE975RqidwpfCcN7X4N18tLk1tzCV72LWd24JwF6BViv",
+  "time": 1795907694,
+  "pct_sold": 100.0
+ },
+ {
+  "type": "SELL",
+  "mint": "B1u4ckLd3L5tik1DdS7Q42nx7j1avmHmFbdUQtiQpump",
+  "tokens": 906651.8505300004,
+  "sol": 0.082696891,
+  "pre": 9066518.5053,
+  "post": 8159866.65477,
+  "wallet": "zeropnl",
+  "sig": "3tTjEzHt1sCEfEokhKR3wpeAvd4bQizLF2VEiBNQ8goE7CrdSX5oAzcimWzTgjLaLMAUqLegBzkGCeypxKS94QAm",
+  "time": 1795907694,
+  "pct_sold": 10.000000000000004
+ },
+ {
+  "type": "SELL",
+  "mint": "B1u4ckLd3L5tik1DdS7Q42nx7j1avmHmFbdUQtiQpump",
+  "tokens": 1133314.8131629992,
+  "sol": 0.103764414,
+  "pre": 10199833.318463,
+  "post": 9066518.5053,
+  "wallet": "zeropnl",
+  "sig": "2Mk2aC4RwhF7m3xAVMixGaVSG6YvFGZoNxZtZSobuGDMzHp2CyXL3J4wkXhHRqkLaGFEBRjHvWDJaaLBPXQoRXZQ",
+  "time": 1795907693,
+  "pct_sold": 11.111111111115461
+ },
+ {
+  "type": "SELL",
+  "mint": "B1u4ckLd3L5tik1DdS7Q42nx7j1avmHmFbdUQtiQpump",
+  "tokens": 1133314.813163001,
+  "sol": 0.104169112,
+  "pre": 11333148.131626,
+  "post": 10199833.318463,
+  "wallet": "zeropnl",
+  "sig": "3rjrQ6UpYYghKtNFVkFoxr7jC4gqWqdjp8tsq81c4f5SdagZkQ5P6ajthZ8W99F8CAdbT7LP2m6wjceeNxdsPvrj",
+  "time": 1795907693,
+  "pct_sold": 10.000000000003539
+ },
+ {
+  "type": "SELL",
+  "mint": "CCnVvyGWqQTKhuDkQRD57URqpK55F3uGBR3AULzvpump",
+  "tokens": 3062370.2978550047,
+  "sol": 0.253429776,
+  "pre": 61247405.957082,
+  "post": 58185035.659227,
+  "wallet": "zeropnl",
+  "sig": "3U2gqJe5u9JEg3seA6JD81FR1MDBf7nPL6yNhoVcC3cp3XmwLPvrG2vEtxfCsjNWegdYxKnNfnb864EsmB9od7dB",
+  "time": 1795817016,
+  "pct_sold": 5.000000000001477
+ },
+ {
+  "type": "SELL",
+  "mint": "CCnVvyGWqQTKhuDkQRD57URqpK55F3uGBR3AULzvpump",
+  "tokens": 3402633.664283,
+  "sol": 0.284616738,
+  "pre": 64650039.621365,
+  "post": 61247405.957082,
+  "wallet": "zeropnl",
+  "sig": "2B7LXaaD5deHdQPc5z2yhtC8pYXgdq3wNCks55Fkp6pKM6VGdmfwC6fZYdHnFwiL2S2nV1nmBH6hccf2D9mN5WoX",
+  "time": 1795817015,
+  "pct_sold": 5.2631578947378195
+ },
+ {
+  "type": "SELL",
+  "mint": "CCnVvyGWqQTKhuDkQRD57URqpK55F3uGBR3AULzvpump",
+  "tokens": 3402633.664283,
+  "sol": 0.287807819,
+  "pre": 68052673.285648,
+  "post": 64650039.621365,
+  "wallet": "zeropnl",
+  "sig": "46u8XdtnPoP2rkMWh3eQ8DRU5LTa9B2BbmFyXSjX9NBuohC4yYapLkXEDjLYvqcg3DYiBF6ieatcAMrdBjqhoXop",
+  "time": 1795817015,
+  "pct_sold": 5.000000000000882
+ },
+ {
+  "type": "SELL",
+  "mint": "CCnVvyGWqQTKhuDkQRD57URqpK55F3uGBR3AULzvpump",
+  "tokens": 3792443.4695879966,
+  "sol": 0.24477661,
+  "pre": 71845116.755236,
+  "post": 68052673.285648,
+  "wallet": "zeropnl",
+  "sig": "2Xk3XZKw45A75R4n7vbJ1Ed76bggeb26R5y6opqTZ2n3akKtJ3gP8woP6WeMm3MXJkg1JGiWKU1aRqBQSnDu9xVq",
+  "time": 1795817014,
+  "pct_sold": 5.2786377708984755
+ },
+ {
+  "type": "SELL",
+  "mint": "CCnVvyGWqQTKhuDkQRD57URqpK55F3uGBR3AULzvpump",
+  "tokens": 4003752.6365150064,
+  "sol": 0.270740638,
+  "pre": 75848869.391751,
+  "post": 71845116.755236,
+  "wallet": "zeropnl",
+  "sig": "3oQnpGz3E1wKan7L2jNiYtRt5fdQHrJCsm8fcjY38aqwqMwDD3d8S3v3uHV5X9ue11qV3fZgZcyh11eE62zCUBdt",
+  "time": 1795817014,
+  "pct_sold": 5.278592375366952
+ },
+ {
+  "type": "SELL",
+  "mint": "CCnVvyGWqQTKhuDkQRD57URqpK55F3uGBR3AULzvpump",
+  "tokens": 4226183.338543996,
+  "sol": 0.289291554,
+  "pre": 80075052.730295,
+  "post": 75848869.391751,
+  "wallet": "zeropnl",
+  "sig": "2T7gxm9c79gNUnXQUD7AmnSBCcQRkGrw3STnjKsANz87uDxTFZeF1utgrkxCnfPSF8gES27a8YKi2wfuFDKCRLH6",
+  "time": 1795817013,
+  "pct_sold": 5.277777777778588
+ },
+ {
+  "type": "SELL",
+  "mint": "CCnVvyGWqQTKhuDkQRD57URqpK55F3uGBR3AULzvpump",
+  "tokens": 4448614.040573001,
+  "sol": 0.31748501,
+  "pre": 84523666.770868,
+  "post": 80075052.730295,
+  "wallet": "zeropnl",
+  "sig": "52ZxUSpW2JxgeXVtnQYDZqYBnr3KDVAVvCgJp8QsSAxA7vxAVRBYHa5NpT9D8vZCrQZnd262MipjPrCqEbbjgyKW",
+  "time": 1795817013,
+  "pct_sold": 5.263157894738026
+ },
+ {
+  "type": "SELL",
+  "mint": "CCnVvyGWqQTKhuDkQRD57URqpK55F3uGBR3AULzvpump",
+  "tokens": 4448614.040573001,
+  "sol": 0.321790253,
+  "pre": 88972280.811441,
+  "post": 84523666.770868,
+  "wallet": "zeropnl",
+  "sig": "u7LJpJr81uDBwVpC2H7j4ivYutvRuhLNQ4pqYioCUyU3BpMLicYbTUAnaNwTeGzeJEfjMkzXRnT9eTQ4tTiCbBy",
+  "time": 1795817013,
+  "pct_sold": 5.0000000000010685
+ },
+ {
+  "type": "SELL",
+  "mint": "CCnVvyGWqQTKhuDkQRD57URqpK55F3uGBR3AULzvpump",
+  "tokens": 5250823.12985599,
+  "sol": 0.313249358,
+  "pre": 94223103.941297,
+  "post": 88972280.811441,
+  "wallet": "zeropnl",
+  "sig": "4sqjiBkaQSRtEQKUQhhfmhcH8DBVNnQftAa3AH3hjhioRggWvfBb7hXzVeCYhLxrkciZMY2eJS7ke5jA1ZPwGnhe",
+  "time": 1795817012,
+  "pct_sold": 5.572755417957113
  },
  {
   "wallet": "theo",
