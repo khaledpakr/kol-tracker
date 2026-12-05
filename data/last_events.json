@@ -1,19 +1,26 @@
 [
  {
-  "wallet": "POORGOAT___",
-  "error": "time_budget_skipped"
- },
- {
-  "wallet": "marcell",
-  "error": "time_budget_skipped"
- },
- {
-  "wallet": "cwuhn4",
-  "error": "time_budget_skipped"
- },
- {
+  "type": "SELL",
+  "mint": "7WgLj54SbieSwutwUhyX1hR1T9Mr1rviYfKWPnBgpump",
+  "tokens": 20096321.06571302,
+  "sol": 1.13366801,
+  "pre": 200963210.657135,
+  "post": 180866889.591422,
   "wallet": "zeropnl",
-  "error": "time_budget_skipped"
+  "sig": "4rEqJH51kxGeTsE1GymtRMhX3AgEsT6z7MB9G1ucD2QhLqAgA63eVE1wTcQU985zXLc9aDDasJjpLtjkg4AqvUA5",
+  "time": 1796354656,
+  "pct_sold": 9.99999999999976
+ },
+ {
+  "type": "BUY",
+  "mint": "7WgLj54SbieSwutwUhyX1hR1T9Mr1rviYfKWPnBgpump",
+  "tokens": 200963210.657135,
+  "sol": 7.09815324,
+  "pre": 0,
+  "post": 200963210.657135,
+  "wallet": "zeropnl",
+  "sig": "3VLni5sLd4zVM32zNYABqFJNqBbB7xpGCt2nxP7dEG5gFDvKmv7jJ6ZKAbJUNBarWvxqzi2N8Cw2EJeX3qZ3DRWG",
+  "time": 1796354650
  },
  {
   "wallet": "decu",
