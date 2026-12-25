@@ -1,32 +1,14 @@
 [
  {
   "type": "BUY",
-  "mint": "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump",
-  "tokens": 526479.1526100002,
-  "sol": 4.910077756,
-  "pre": 8935560.203817,
-  "post": 9462039.356427,
+  "mint": "H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ",
+  "tokens": 2357869.534840999,
+  "sol": 8.129797906,
+  "pre": 15442670.228977,
+  "post": 17800539.763818,
   "wallet": "POORGOAT___",
-  "sig": "4AMD65HALyRXtLuY3miPWxmAb9j4bS1QEFojMNWFHWqvzQzodPpgMuYLzRgyXMN32bLACXk4yB36MFnzjetcJXHz",
-  "time": 1798223841
- },
- {
-  "type": "SELL",
-  "quote": "USDC",
-  "mint": "2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc",
-  "tokens": 19815391.693579,
-  "sol": 1364.536318999999,
-  "usdc": 1364.536318999999,
-  "pre": 19815391.693579,
-  "post": 0.0,
-  "wallet": "marcell",
-  "sig": "5ddqeq3buU6yDqRjM55DzJMzRskGSvbnccheKG78vGHArjU7A4XDbz7nt2EavbUKEHeUMKpX9dHvT8cPF87RMP8s",
-  "time": 1798214426,
-  "pct_sold": 100.0
- },
- {
-  "wallet": "cwuhn4",
-  "error": "time_budget_skipped"
+  "sig": "5e2b6KZAJCk1CSjS9uDzBk6xQzucL8VmiHMy5nDMFZynMXy8JLwKDBSMQmnLJ4M8qfz3J3r3WssFSdcnauEa1hjr",
+  "time": 1798173231
  },
  {
   "wallet": "zeropnl",
