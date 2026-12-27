@@ -1,13 +1,5 @@
 [
  {
-  "wallet": "cwuhn4",
-  "error": "time_budget_skipped"
- },
- {
-  "wallet": "zeropnl",
-  "error": "time_budget_skipped"
- },
- {
   "wallet": "decu",
   "error": "time_budget_skipped"
  },
