@@ -1,57 +1,11 @@
 [
  {
-  "type": "BUY",
-  "quote": "USDC",
-  "mint": "H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ",
-  "tokens": 1168862.3598250002,
-  "sol": 100.06446400000004,
-  "usdc": 100.06446400000004,
-  "pre": 22389747.066384,
-  "post": 23558609.426209,
-  "wallet": "POORGOAT___",
-  "sig": "41J4Hsh4DMLG9auTZL5BhJ8ydARNTU2KXFkxtt9bSzab4HSm22NUJimQiH1T7AL9FHkWQn6Gogt8MKFvcNkXeiE9",
-  "time": 1798430900
+  "wallet": "cwuhn4",
+  "error": "time_budget_skipped"
  },
  {
-  "type": "SELL",
-  "quote": "USDC",
-  "mint": "2iRVQXyvMZEBoRLnoniMXzrUdwZafnSqud2qDLEVNrNx",
-  "tokens": 5000000.0,
-  "sol": 93.277513,
-  "usdc": 93.277513,
-  "pre": 36680154.846166,
-  "post": 31680154.846166,
-  "wallet": "cwuhn4",
-  "sig": "4fX7Fgvz55BXKdMQtoUUCstzCnkzGATfNXXZZGHei2XzY3fhfWNfME4LvK7AHfSfQVhUSC2Di7eWFu8Cqfu3C7nY",
-  "time": 1798480169,
-  "pct_sold": 13.631349215862501
- },
- {
-  "type": "SELL",
-  "quote": "USDC",
-  "mint": "2iRVQXyvMZEBoRLnoniMXzrUdwZafnSqud2qDLEVNrNx",
-  "tokens": 17000000.0,
-  "sol": 140.126491,
-  "usdc": 140.126491,
-  "pre": 53680154.846166,
-  "post": 36680154.846166,
-  "wallet": "cwuhn4",
-  "sig": "4E8AnQy22vvYgVUEyHbRahNUfmSwcRVWvRv3NkSmuUxFXnbyLrkd1km4Mnn1qgdAnVWYwjiziJ42wqDh64BKUb7D",
-  "time": 1798479885,
-  "pct_sold": 31.669059168547076
- },
- {
-  "type": "BUY",
-  "quote": "USDC",
-  "mint": "2iRVQXyvMZEBoRLnoniMXzrUdwZafnSqud2qDLEVNrNx",
-  "tokens": 53680154.846166,
-  "sol": 450.144327,
-  "usdc": 450.144327,
-  "pre": 0,
-  "post": 53680154.846166,
-  "wallet": "cwuhn4",
-  "sig": "2doXZkj9ag3YhZvdh9UTbwyiHiHRGLrAJ8DipmDGjGVisrsJczdLc53Yo4P7yqdNACWrPeP2scMBEGaAVa1MudL4",
-  "time": 1798479871
+  "wallet": "zeropnl",
+  "error": "time_budget_skipped"
  },
  {
   "wallet": "decu",
