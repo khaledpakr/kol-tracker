@@ -1,16 +1,15 @@
 [
  {
-  "type": "BUY",
-  "quote": "USDC",
-  "mint": "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump",
-  "tokens": 863675.8703579977,
-  "sol": 150.01830699999994,
-  "usdc": 150.01830699999994,
-  "pre": 18368631.515073,
-  "post": 19232307.385431,
-  "wallet": "POORGOAT___",
-  "sig": "2jW5UENg14SpMkujwXc9Vkb5SrXew7bRdoQpkYkyvV9iD9Yp5AyMwnj4AcQJjE1iX8xaT8v2k1dDErMGzQoNBSxn",
-  "time": 1798502718
+  "wallet": "cwuhn4",
+  "error": "time_budget_skipped"
+ },
+ {
+  "wallet": "zeropnl",
+  "error": "time_budget_skipped"
+ },
+ {
+  "wallet": "decu",
+  "error": "time_budget_skipped"
  },
  {
   "wallet": "Cented",
