@@ -1,7 +1,103 @@
 [
  {
-  "wallet": "marcell",
-  "error": "time_budget_skipped"
+  "type": "SELL",
+  "mint": "D2VzHA4exKjtGdS2o4UHJzTPHhCoKdLVDEkFjMLPDqs7",
+  "tokens": 20196601.998258,
+  "sol": 1.239671926,
+  "pre": 20196601.998258,
+  "post": 0.0,
+  "wallet": "Gfree",
+  "sig": "2Ehe2ob6pTEVMinhVK47fJ2tvczHS6Mofb5UKsch64itLUpn44yzwzZ8UjD3P93W926V4NAzqBms1V6WEK2PEbhb",
+  "time": 1798598412,
+  "pct_sold": 100.0
+ },
+ {
+  "type": "BUY",
+  "mint": "D2VzHA4exKjtGdS2o4UHJzTPHhCoKdLVDEkFjMLPDqs7",
+  "tokens": 134384.94200899825,
+  "sol": 0.013005,
+  "pre": 20062217.056249,
+  "post": 20196601.998258,
+  "wallet": "Gfree",
+  "sig": "38cvtqYyRVmmJiQYteLpMkJhHKAWQsu4RaBu5gS4DNCUzePpzD3WUGcGXCHMR74uMC8VBnAWW2Lxrk86W3J7t7Aj",
+  "time": 1798598165
+ },
+ {
+  "type": "BUY",
+  "mint": "D2VzHA4exKjtGdS2o4UHJzTPHhCoKdLVDEkFjMLPDqs7",
+  "tokens": 103168.39221400023,
+  "sol": 0.014005,
+  "pre": 19959048.664035,
+  "post": 20062217.056249,
+  "wallet": "Gfree",
+  "sig": "3yF95bpFG7YwtYhAmgEhhojoLU3ne1jJiEtonVKrVitKRutozWo9fJqMENmuCG7Day7JTwaKxECnTsKcx8sdCE4C",
+  "time": 1798598054
+ },
+ {
+  "type": "BUY",
+  "mint": "D2VzHA4exKjtGdS2o4UHJzTPHhCoKdLVDEkFjMLPDqs7",
+  "tokens": 105032.30153600127,
+  "sol": 0.014005,
+  "pre": 19854016.362499,
+  "post": 19959048.664035,
+  "wallet": "Gfree",
+  "sig": "3njoo6NuFAiKc9SS2Y1XFik7KXGYp3kGp8VeFpadtuXTjfptsZ1yFmazKCgyhjp4JkSZ3JndjJCnPMAvJwJQzMYw",
+  "time": 1798597963
+ },
+ {
+  "type": "BUY",
+  "mint": "D2VzHA4exKjtGdS2o4UHJzTPHhCoKdLVDEkFjMLPDqs7",
+  "tokens": 56182.97602899745,
+  "sol": 0.014005,
+  "pre": 19797833.38647,
+  "post": 19854016.362499,
+  "wallet": "Gfree",
+  "sig": "31MzqMKyrC4wtyz1cx7rUmkbikWxv2qYmGg5feRHKFCVQUsbzG6noSh8LpMmChxuYkQHVkgUs3czfeJHaxh7gjG4",
+  "time": 1798597769
+ },
+ {
+  "type": "BUY",
+  "mint": "4REtxWGme2FdevtVDPuBa2FfhU2XckYdxSF8Sj24pump",
+  "tokens": 86150.54262600094,
+  "sol": 0.009205,
+  "pre": 33727967.075348,
+  "post": 33814117.617974,
+  "wallet": "Gfree",
+  "sig": "3iVZRWXkrcCJVhLK1G4gM3UDK7Y5dnGuGiq3ZZyeGG58FC2KhvuQrxfmB6dHEjbeCcpEkxBxLnTAtDbcpVVZBMWS",
+  "time": 1798591961
+ },
+ {
+  "type": "BUY",
+  "mint": "4REtxWGme2FdevtVDPuBa2FfhU2XckYdxSF8Sj24pump",
+  "tokens": 113119.92716799676,
+  "sol": 0.013005,
+  "pre": 33614847.14818,
+  "post": 33727967.075348,
+  "wallet": "Gfree",
+  "sig": "52wFSW2DweBYhpfRsfi5EZ8ZGSDXJmy4yLMCUAckhUdYyLfhPezqQCvi382guHvx25DG46Er4PNUwb7PidgPBYXC",
+  "time": 1798591883
+ },
+ {
+  "type": "BUY",
+  "mint": "4REtxWGme2FdevtVDPuBa2FfhU2XckYdxSF8Sj24pump",
+  "tokens": 114208.27453099936,
+  "sol": 0.014005,
+  "pre": 33500638.873649,
+  "post": 33614847.14818,
+  "wallet": "Gfree",
+  "sig": "3G7Hy5zhQAb5M1wGMY2tumMvXYRqmy16d4Nqwi9H5ecUGNN8eikisLwnzyuFghr69oBpvEmYaqFKJH4fTdj9Akg3",
+  "time": 1798591583
+ },
+ {
+  "type": "BUY",
+  "mint": "4REtxWGme2FdevtVDPuBa2FfhU2XckYdxSF8Sj24pump",
+  "tokens": 33500638.873649,
+  "sol": 2.00477235,
+  "pre": 0,
+  "post": 33500638.873649,
+  "wallet": "Gfree",
+  "sig": "2RMTxctwzDtPMBEynxFEgeKhM56ZQqYG5ToNQiX1scgv8EFmXHC6XG2yBF8pHEy1jQgbnADoANF7hk77HJVoMow",
+  "time": 1798591485
  },
  {
   "wallet": "cwuhn4",
