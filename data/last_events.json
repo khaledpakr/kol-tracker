@@ -1,27 +1,15 @@
 [
  {
-  "type": "SELL",
-  "mint": "2RUWMLJhedsn842PXGWaV8zdRK9Y2pss8Qede7afpump",
-  "tokens": 6761603.238738999,
-  "sol": 0.685990091,
-  "pre": 135232064.774786,
-  "post": 128470461.536047,
-  "wallet": "zeropnl",
-  "sig": "3ZzZfyzeRRDtHAkteubfaWnghyrsNhZJPMku7xzyAZP52tUUPtYRRQUKEQqDbUjoVzVwSGnUjamhzmizw5F8xmK4",
-  "time": 1798674598,
-  "pct_sold": 4.999999999999778
+  "wallet": "cwuhn4",
+  "error": "time_budget_skipped"
  },
  {
-  "type": "SELL",
-  "mint": "2RUWMLJhedsn842PXGWaV8zdRK9Y2pss8Qede7afpump",
-  "tokens": 7117477.093409002,
-  "sol": 0.760060892,
-  "pre": 142349541.868195,
-  "post": 135232064.774786,
   "wallet": "zeropnl",
-  "sig": "eDu7tarbxCfE5N1jHZCF362VKdtNuVQxA6YqGJxHZudgRbfcsQr6H8FGETNvsEgjym84Ro1Uj8pA3LrBvXKCcUb",
-  "time": 1798674598,
-  "pct_sold": 4.999999999999474
+  "error": "time_budget_skipped"
+ },
+ {
+  "wallet": "decu",
+  "error": "time_budget_skipped"
  },
  {
   "wallet": "Cented",
