@@ -1,5 +1,9 @@
 [
  {
+  "wallet": "Gfree",
+  "error": "time_budget_skipped"
+ },
+ {
   "wallet": "POORGOAT___",
   "error": "time_budget_skipped"
  },
