@@ -1,27 +1,14 @@
 [
  {
-  "type": "BUY",
-  "quote": "USDC",
-  "mint": "He5XcCaLrygisurxfDYH7vumKW5yopVZcA9DKPvpH4Lz",
-  "tokens": 17755700.794834,
-  "sol": 1000.0498349999998,
-  "usdc": 1000.0498349999998,
-  "pre": 0,
-  "post": 17755700.794834,
-  "wallet": "marcell",
-  "sig": "62we24aFzuicvs396MZYrCrGRBnZH9y7kYx5zsDEjhBLE1GRnfsfjbtS1DZLbvhdmwkFzsiTAeGhw4aSrEdiSmYQ",
-  "time": 1797459574
- },
- {
   "type": "SELL",
-  "mint": "VEz2iGoTiC7HwVbArKXqJQnvWtJodHfMQE72xrnpump",
-  "tokens": 129603777.712986,
-  "sol": 8.514301104,
-  "pre": 129603777.712986,
+  "mint": "HdWnVoMnfu8PDohZwaR21fTfE8M4FnPRYS6kRhispump",
+  "tokens": 172300832.737163,
+  "sol": 6.416443412,
+  "pre": 172300832.737163,
   "post": 0.0,
   "wallet": "zeropnl",
-  "sig": "5P6e5zfERf3AzboBY231WBbEsYXF7Nsj6jsdDbRQK5itH8S2JEFMeGYWFSx3ABK9HS1PdTr9hiuXYjTZJKVXkXMi",
-  "time": 1798739715,
+  "sig": "2SN5zC3hrfFXFoepnxnqy8VVpn8ywp6jTyYRB5pJ7tSMdixkWmqeDfgECCH4Pzc88L6TQSWC2d4rbDgoRGZiDMY1",
+  "time": 1798751529,
   "pct_sold": 100.0
  },
  {
