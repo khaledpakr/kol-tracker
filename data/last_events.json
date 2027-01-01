@@ -1,15 +1,28 @@
 [
  {
-  "wallet": "cwuhn4",
-  "error": "time_budget_skipped"
+  "type": "BUY",
+  "quote": "USDC",
+  "mint": "He5XcCaLrygisurxfDYH7vumKW5yopVZcA9DKPvpH4Lz",
+  "tokens": 17755700.794834,
+  "sol": 1000.0498349999998,
+  "usdc": 1000.0498349999998,
+  "pre": 0,
+  "post": 17755700.794834,
+  "wallet": "marcell",
+  "sig": "62we24aFzuicvs396MZYrCrGRBnZH9y7kYx5zsDEjhBLE1GRnfsfjbtS1DZLbvhdmwkFzsiTAeGhw4aSrEdiSmYQ",
+  "time": 1797459574
  },
  {
+  "type": "SELL",
+  "mint": "VEz2iGoTiC7HwVbArKXqJQnvWtJodHfMQE72xrnpump",
+  "tokens": 129603777.712986,
+  "sol": 8.514301104,
+  "pre": 129603777.712986,
+  "post": 0.0,
   "wallet": "zeropnl",
-  "error": "time_budget_skipped"
- },
- {
-  "wallet": "decu",
-  "error": "time_budget_skipped"
+  "sig": "5P6e5zfERf3AzboBY231WBbEsYXF7Nsj6jsdDbRQK5itH8S2JEFMeGYWFSx3ABK9HS1PdTr9hiuXYjTZJKVXkXMi",
+  "time": 1798739715,
+  "pct_sold": 100.0
  },
  {
   "wallet": "Cented",
