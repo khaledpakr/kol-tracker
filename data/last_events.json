@@ -1,15 +1,15 @@
 [
  {
-  "type": "SELL",
-  "mint": "HdWnVoMnfu8PDohZwaR21fTfE8M4FnPRYS6kRhispump",
-  "tokens": 172300832.737163,
-  "sol": 6.416443412,
-  "pre": 172300832.737163,
-  "post": 0.0,
+  "wallet": "cwuhn4",
+  "error": "time_budget_skipped"
+ },
+ {
   "wallet": "zeropnl",
-  "sig": "2SN5zC3hrfFXFoepnxnqy8VVpn8ywp6jTyYRB5pJ7tSMdixkWmqeDfgECCH4Pzc88L6TQSWC2d4rbDgoRGZiDMY1",
-  "time": 1798751529,
-  "pct_sold": 100.0
+  "error": "time_budget_skipped"
+ },
+ {
+  "wallet": "decu",
+  "error": "time_budget_skipped"
  },
  {
   "wallet": "Cented",
